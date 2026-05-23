@@ -1,5 +1,5 @@
 trigger:
-- main
+- master
 
 pool:
   vmImage: ubuntu-latest
@@ -28,4 +28,6 @@ stages:
             inputs:
               action: deploy
               kubernetesServiceConnection: 'K8S-ServiceConnection'
-              manifests: 'k8s/deployment.yaml'
+              manifests: |
+                      k8s/deployment.yaml
+                      k8s/service.yaml
