@@ -28,6 +28,4 @@ stages:
             inputs:
               action: deploy
               kubernetesServiceConnection: 'K8S-ServiceConnection'
-              manifests: |
-                      k8s/deployment.yaml
-                      k8s/service.yaml
+              manifests: 'k8s/*.yaml'
